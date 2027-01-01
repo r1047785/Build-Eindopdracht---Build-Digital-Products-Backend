@@ -22,6 +22,12 @@ Je hebt Node.js 22.9 of nieuwer nodig, en een MongoDB-databank (bijvoorbeeld op 
 
 Tests uitvoeren: `npm test`
 
+## Online
+
+De API staat op Render: <https://dan-cooper-api.onrender.com/api/v1/health>
+
+De gratis server valt stil na een tijd zonder bezoek. Het eerste verzoek kan dan 50 seconden of langer duren.
+
 ## Adressen
 
 | Adres | Antwoord |
